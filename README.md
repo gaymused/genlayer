@@ -1,5 +1,9 @@
 # Prompt Duel
 
+**Live app:** https://promptduelgenlayer.pages.dev
+
+The Cloudflare Pages Function in `cloudflare-pages/` routes requests to the dynamic Worker configured in `frontend/cloudflare.config.ts`. The Pages home, leaderboard, and room routes were verified after migration. The old Vercel project is retained for recovery. Browser wallet data stored on the old Vercel origin does not automatically move to the Pages origin; use the same wallet credentials when reconnecting.
+
 A multiplayer prompt engineering mini-game built on **GenLayer**. Players compete in rooms to craft the best AI prompt for a given challenge. Prompts are scored by LLM consensus through GenLayer's **Intelligent Contracts** and **Optimistic Democracy**.
 
 ## How It Works

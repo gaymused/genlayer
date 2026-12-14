@@ -1,0 +1,8 @@
+{
+  "name": "promptduelgenlayer",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-14",
+  "services": [
+    { "binding": "APP", "service": "prompt-duel-migration-preview" }
+  ]
+}
